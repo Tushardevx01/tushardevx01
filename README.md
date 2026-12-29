@@ -147,10 +147,9 @@ I believe the best software is **invisible to the user** — so seamless it feel
 ## 📊 Daily Bugle — Commit Log
 
 
-<div>
-  <img src="https://github-readme-stats.vercel.app/api?username=Tushardevx01&show_icons=true&hide_border=true&theme=dark&bg_color=0D1117&title_color=E23636&text_color=C9D1D9&icon_color=5085C8&count_private=true" alt="GitHub Stats" />
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Tushardevx01&layout=compact&hide_border=true&theme=dark&bg_color=0D1117&title_color=E23636&text_color=C9D1D9&count_private=true" alt="Top Languages" />
+<div align="center">
+  <img src="https://github-stats-extended.vercel.app/api?username=Tushardevx01&amp;show_icons=true&amp;hide_border=true&amp;theme=dark&amp;bg_color=0D1117&amp;title_color=E23636&amp;text_color=C9D1D9&amp;icon_color=5085C8" alt="GitHub Stats" width="49%" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Tushardevx01&amp;layout=compact&amp;hide_border=true&amp;theme=dark&amp;bg_color=0D1117&amp;title_color=E23636&amp;text_color=C9D1D9" alt="Top Languages" width="49%" />
 </div>
 
 <br/>
